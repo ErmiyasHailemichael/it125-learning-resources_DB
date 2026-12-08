@@ -42,3 +42,7 @@ psql -d learn4immigrants_demo -f data.sql
 psql -d learn4immigrants_demo -f queries.sql
 psql -d learn4immigrants_demo -f views.sql
 ```
+
+## How to run (MySQL Workbench)
+1. Open and run `mysql_setup.sql` once to create the database and load the data.
+2. Open `mysql_demo.sql` to run the four queries and the view.
