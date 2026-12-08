@@ -48,4 +48,4 @@ psql -d learn4immigrants_demo -f views.sql
 2. Open `mysql_demo.sql` to run the four queries and the view.
 
 ## Slide Show
-[Slide Shows](https://docs.google.com/presentation/d/1TmGqdBzETHVhe-BaAdwiiNWEAz_1GpfWj7tU8Q1awVw/edit?usp=sharing)
+<a href="https://docs.google.com/presentation/d/1TmGqdBzETHVhe-BaAdwiiNWEAz_1GpfWj7tU8Q1awVw/edit?usp=sharing" target="_blank">Slide Shows</a>
